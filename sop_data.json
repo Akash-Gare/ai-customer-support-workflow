@@ -1,0 +1,36 @@
+{
+  "business_name": "Bloom Aesthetics Clinic",
+  "hours": {
+    "days": "Mon–Sat",
+    "timing": "9 am–7 pm"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "price": "from £200"
+    },
+    {
+      "name": "Fillers",
+      "price": "from £250"
+    },
+    {
+      "name": "Consultations",
+      "price": "free"
+    }
+  ],
+  "booking": {
+    "methods": [
+      "WhatsApp",
+      "website"
+    ],
+    "cancellation_policy": "24hr cancellation required"
+  },
+  "escalation_rules": [
+    "Complaint detected",
+    "Medical question detected (e.g., side effects, treatment safety, suitability, clinic procedures)",
+    "Pricing negotiation detected",
+    "More than 2 unanswered questions (information not in SOP)",
+    "Explicit request for human support",
+    "Angry or frustrated sentiment"
+  ]
+}

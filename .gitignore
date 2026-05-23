@@ -1,0 +1,24 @@
+# Environment variables (secret API keys)
+.env
+
+# Python build & cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+.antigravity/
+.gemini/
+
+# Timestamped session transcripts (keep template in_scope, out_of_scope, etc.)
+transcripts/session_*.md
